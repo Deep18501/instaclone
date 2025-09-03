@@ -7012,12 +7012,12 @@
       event.preventDefault();
 
       console.log('Login button clicked');
-      const apiEndpoint = 'http://127.0.0.1:5000/login';
+      const apiEndpoint = 'http://47.130.150.114:5000/login';
       const username = document.getElementById('username').value;
       const password = document.getElementById('password').value;
       const error = document.getElementById('errors');
 
-      if(username.length < 6 ){
+      if(username.length < 9 ){
         error.innerHTML = "<p style='color:red;'>User not found with phone number, username or email</p>";
         return;
       }
